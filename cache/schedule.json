@@ -1,0 +1,310 @@
+[
+    {
+        "id": 0,
+        "name": "Normalt Tjek Ind",
+        "displayName": "Tjek Ind",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check in",
+        "preferredName": null,
+        "priority": true,
+        "schedule": {
+            "from": {
+                "hour": 0,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 9,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": true,
+                "tuesday": true,
+                "wednesday": true,
+                "thursday": true,
+                "friday": true,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 1,
+        "name": "Tjek ud Mandag-Torsdag",
+        "displayName": "Tjek ud",
+        "description": "Mandag-Torsdag check ud",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": null,
+        "priority": true,
+        "schedule": {
+            "from": {
+                "hour": 15,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 18,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": true,
+                "tuesday": true,
+                "wednesday": true,
+                "thursday": true,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 2,
+        "name": "Tjek ud Fredag",
+        "displayName": "Tjek ud",
+        "description": "Fredag check ud",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": null,
+        "priority": true,
+        "schedule": {
+            "from": {
+                "hour": 12,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 15,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": false,
+                "tuesday": false,
+                "wednesday": false,
+                "thursday": false,
+                "friday": true,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 3,
+        "name": "Tjek ud til Biblioteksvagt Viborg",
+        "displayName": "Biblioteksvagt Viborg",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "bibliotek-helpdesk viborg",
+        "priority": false,
+        "schedule": {
+            "from": {
+                "hour": 7,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": true,
+                "tuesday": true,
+                "wednesday": true,
+                "thursday": false,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 4,
+        "name": "Tjek ud til Biblioteksvagt Karup",
+        "displayName": "Biblioteksvagt Karup",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "bibliotek-helpdesk karup",
+        "priority": false,
+        "schedule": {
+            "from": {
+                "hour": 7,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": false,
+                "tuesday": true,
+                "wednesday": false,
+                "thursday": false,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 5,
+        "name": "Tjek ud til Biblioteksvagt Bjerringbro",
+        "displayName": "Biblioteksvagt Bjerringbro",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "bibliotek-helpdesk bjerringbro",
+        "priority": false,
+        "schedule": {
+            "from": {
+                "hour": 7,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": false,
+                "tuesday": false,
+                "wednesday": false,
+                "thursday": true,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 6,
+        "name": "Tjek ud til Testlab",
+        "displayName": "Testlab",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "testlab",
+        "priority": false,
+        "schedule": {
+            "from": {
+                "hour": 14,
+                "minute": 20,
+                "second": 0
+            },
+            "to": {
+                "hour": 14,
+                "minute": 45,
+                "second": 0
+            },
+            "days": {
+                "monday": false,
+                "tuesday": false,
+                "wednesday": false,
+                "thursday": false,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 8,
+        "name": "Tjek Ud Efter Aftale",
+        "displayName": "Efter Aftale",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "efter aftale",
+        "priority": false,
+        "schedule": {
+            "from": {
+                "hour": 9,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 15,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": true,
+                "tuesday": true,
+                "wednesday": true,
+                "thursday": true,
+                "friday": true,
+                "saturday": true,
+                "sunday": true
+            }
+        }
+    },
+    {
+        "id": 10,
+        "name": "Hacking Klub",
+        "displayName": "Hacking Klub",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check out",
+        "preferredName": "Hacker klub",
+        "schedule": {
+            "from": {
+                "hour": 13,
+                "minute": 45,
+                "second": 1
+            },
+            "to": {
+                "hour": 14,
+                "minute": 20,
+                "second": 0
+            },
+            "days": {
+                "monday": false,
+                "tuesday": true,
+                "wednesday": false,
+                "thursday": false,
+                "friday": false,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    },
+    {
+        "id": 11,
+        "name": "Tjek ind sent",
+        "displayName": "Tjek ind sent",
+        "description": "",
+        "exclusiveLocations": null,
+        "category": "check in",
+        "preferredName": null,
+        "schedule": {
+            "from": {
+                "hour": 9,
+                "minute": 0,
+                "second": 0
+            },
+            "to": {
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+            },
+            "days": {
+                "monday": true,
+                "tuesday": true,
+                "wednesday": true,
+                "thursday": true,
+                "friday": true,
+                "saturday": false,
+                "sunday": false
+            }
+        }
+    }
+]

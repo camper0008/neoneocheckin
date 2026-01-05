@@ -1,0 +1,34 @@
+{
+  "name": "cache",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/main.js",
+  "scripts": {
+    "test": "jest --maxWorkers=1",
+    "test-handles": "jest --maxWorkers=1 --detect-open-handles",
+    "test-watch": "jest --maxWorkers=1 --watch",
+    "test-junit": "jest --ci --reporters=default --reporters=jest-junit",
+    "coverage": "jest --coverage",
+    "start": "node build/main.js --enable-source-maps",
+    "dev": "nodemon build/main.js --config nodemon.json",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/cors": "^2.8.13",
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.4.0",
+    "@types/node": "^18.14.2",
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "jest": "^29.4.3",
+    "jest-junit": "^15.0.0",
+    "nodemon": "^2.0.20",
+    "ts-jest": "^29.0.5",
+    "typescript": "^4.9.5"
+  }
+}

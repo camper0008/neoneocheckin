@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,600,0,0" />
+    <title>Neocheckin</title>
+  </head>
+  <body>
+    <div id="user">
+      <input id="rfid">
+      <div id="user-container"></div>
+    </div>
+    <div id="list"></div>
+    <div id="options"></div>
+
+    <div id="misc-info">
+      <input type="checkbox" id="show-legend">
+
+      <time id="clock">00:00:00</time>
+
+      <div id="employees"></div>
+
+      <div id="legend-button">
+        <label class="button" for="show-legend" id="show-legend-label">Vis ikonforklaring</label>
+      </div>
+
+      <div id="legend">
+        <div class="task invalid">
+          <span class="icon"><img src="error.svg"></span>
+          <p class="message"> Anmodningen blev kasseret, fordi den var forkert formateret</p>
+        </div>
+        <div class="task processing">
+          <span class="icon"><img src="pending.svg"></span>
+          <p class="message"> Anmodning er under behandling</p>
+        </div>
+        <div class="task cached">
+          <span class="icon"><img src="check_circle.svg"></span>
+          <p class="message"> Systemet kunne ikke få kontakt til instrukdb,<br>så anmodningen er gemt til senere</p>
+        </div>
+        <div class="task done">
+          <span class="icon"><img src="done.svg"></span>
+          <p class="message"> Anmodning er blevet behandlet og var succesfuld</p>
+        </div>
+      </div>
+
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
